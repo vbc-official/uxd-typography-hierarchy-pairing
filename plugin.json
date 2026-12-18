@@ -1,0 +1,17 @@
+{
+  "name": "uxd-typography-hierarchy-pairing",
+  "displayName": "Modular Type Scales, Line-Height Ratios, and Readability Pairing (Thang tỷ lệ chữ mô-đun, chiều cao dòng và phối cặp font dễ đọc)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-typography-hierarchy-pairing",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Modular Type Scales, Line-Height Ratios, and Readability Pairing | Thang tỷ lệ chữ mô-đun, chiều cao dòng và phối cặp font dễ đọc - Thiết lập hệ thống kiểu chữ nhất quán về toán học",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-typography-hierarchy-pairing (Thang tỷ lệ chữ mô-đun, chiều cao dòng và phối cặp font dễ đọc) to my current task",
+    "Validate inputs and checklist for uxd-typography-hierarchy-pairing"
+  ]
+}
